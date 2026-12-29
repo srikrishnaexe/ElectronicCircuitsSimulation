@@ -34,7 +34,7 @@ model=nfet_01v8_lvt
 spiceprefix=X
 }
 C {/home/srikrishna/Downloads/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8_lvt.sym} 40 20 0 0 {name=M1
-W=1
+W=2
 L=0.35
 nf=1
 mult=1
